@@ -11,3 +11,4 @@ Hybrid Telegram Bot + WebApp for coffee shop loyalty system.
 ```bash
 docker-compose up -d
 ```
+# posbot-loyalty
